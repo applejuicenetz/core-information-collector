@@ -3,7 +3,7 @@ module github.com/applejuicenetz/core-information-collector
 go 1.27
 
 require (
-	fyne.io/fyne/v2 v2.8.2
+	fyne.io/fyne/v2 v2.8.3
 	fyne.io/systray v1.12.3-0.20260810170012-af4e8e793ec4
 )
 

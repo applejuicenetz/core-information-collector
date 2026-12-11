@@ -1,0 +1,14 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "container",
+      "type": "shell",
+      "command": "docker build -t applejuicenet/collector:dev -f Dockerfile . && docker run --rm --name applejuice-collector -v \"${workspaceFolder}/collector.xml:/app/appleJuice/collector/collector.xml\" applejuicenet/collector:dev",
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    }
+  ]
+}
